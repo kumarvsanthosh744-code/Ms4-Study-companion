@@ -1,5 +1,5 @@
 FROM gcc:latest
-RUN apt-get update && apt-get install -y ttyd && rm -rf /var/lib/apt/lists/*
+RUN curl -L https://github.com/tsl0922/ttyd/releases/latest/download/ttyd.x86_64 -o /usr/local/bin/ttyd && chmod +x /usr/local/bin/ttyd
 WORKDIR /app
 COPY . .
 RUN gcc ms4.c -o app
