@@ -1,0 +1,51 @@
+========================================================================
+  FIRST-YEAR B.TECH IT SURVIVAL GUIDE (HOW PSG TECH & EXAMS WORK)
+========================================================================
+
+  1. WHAT IS CA vs SEMESTER EXAM? (40 / 60 MARK SPLIT)
+  ----------------------------------------------------------------------
+  - Theory Courses (Maths, EES, Chemistry, C Programming):
+      * 40% Continuous Assessment (CA) : Internal tests + tutorials
+        conducted during the semester.
+      * 60% Final Examination (FE)     : 3-hour, 100-mark Semester Exam
+        at the end of the term covering ALL 5 units.
+
+  - Lab Courses (like C-LAB on Thursday):
+      * 60% Continuous Assessment (CA) : Weekly lab execution & record.
+      * 40% Final Examination (FE)     : End-semester practical test.
+
+  2. HOW CA 1, CA 2, CA 3 & SEMESTER EXAMS SPLIT THE SYLLABUS
+  ----------------------------------------------------------------------
+  Every theory subject has 5 Units (also called CO1 to CO5):
+
+    * CA 1          : Unit I & Unit II   (Tentative: Oct 10 - Oct 15)
+    * CA 2          : Unit III & Unit IV (Tentative: Nov 10 - Nov 15)
+    * CA 3          : Unit V ONLY        (Tentative: Dec 10 - Dec 15)
+    * Semester Exam : All 5 Units        (Tentative: Late Dec - Jan)
+
+    Note: In Maths (23I101), CA 3 is strictly CO 5 (Vector Calculus).
+
+  3. QUICK COLLEGE DICTIONARY (TERMS YOU WILL HEAR EVERY DAY)
+  ----------------------------------------------------------------------
+  - CO (Course Outcome) : The 5 syllabus units (CO1 = Unit I .. CO5 = V).
+  - Credits (L-T-P-C)   : Lecture, Tutorial, Practical hours & weight.
+                          4-credit subjects (Maths, EES) move your GPA
+                          more than 3-credit subjects!
+  - Tutorials           : Extra problem-solving hours / short tests.
+  - SGPA / CGPA         : Semester GPA (one term) vs Cumulative GPA
+                          (overall average across all semesters).
+  - Timetable Codes     : EES = Basics of Electrical & Electronics Sys,
+                          C-LAB = C Programming Lab, LIB = Library,
+                          PWP / EP / TWM = Dept. & skill-building hours.
+
+  4. SMART HABITS FOR FIRST-YEAR B.TECH IT STUDENTS
+  ----------------------------------------------------------------------
+  - Score high in CA 1, CA 2 & CA 3: A strong 40% internal score takes
+    huge pressure off the final Semester Exam.
+  - Never miss C-LAB (Thu 1.40 - 5.10): 60% of lab marks come from
+    regular weekly performance, not just the final exam.
+  - Stay above attendance requirements every month so you are never
+    blocked from writing CA or Semester exams.
+  - Use Option 2 of Ms4 before each CA to pick your target marks tier
+    and follow the Idea -> Action -> [x] Checklist step by step!
+========================================================================

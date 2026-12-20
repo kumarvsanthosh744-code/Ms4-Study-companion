@@ -1,0 +1,32 @@
+============================================================
+  SUBJECT 2: BEEE / PHYSICS (23I102)
+  PSG College of Technology | B.Tech IT - Sem 1
+============================================================
+
+  TENTATIVE EXAM SCHEDULE (Dates Only - No Year):
+  - CA 1     : Unit I & Unit II   (Tentative: Oct 10 - 15)
+  - CA 2     : Unit III & Unit IV (Tentative: Nov 10 - 15)
+  - CA 3     : Unit V ONLY        (Tentative: Dec 10 - 15)
+  - Semester : All 5 Units        (Tentative: Late Dec - Jan)
+
+  [CA 1] UNIT I (CO1) - DC CIRCUITS:
+  - Ohm's & Kirchhoff's Laws, Star-Delta Conversion
+  - Maxwell Loop (Mesh), Thevenin, Norton, Superposition, MPT
+
+  [CA 1] UNIT II (CO2) - AC CIRCUITS:
+  - 1-Phase & 3-Phase AC, RMS / Peak / Form Factors
+  - Series & Parallel RLC, Phasor Diagrams, Resonance, PF
+
+  [CA 2] UNIT III (CO3) - MAGNETIC CIRCUITS & MATERIALS:
+  - Magnetic Circuits, Air Gaps, B-H Curves, Inductance
+  - Transformers, Domain Theory of Hysteresis, Core Losses
+
+  [CA 2] UNIT IV (CO4) - DIODES, RECTIFIERS & BJTs:
+  - p-n Junction, Zener Breakdown & Voltage Regulator
+  - Full-Wave Bridge & Centre-Tap Rectifiers, BJT CE Curves
+
+  [CA 3] UNIT V (CO5) ONLY - OPERATIONAL AMPLIFIERS:
+  - IC 741 Ideal vs Real, Slew Rate, CMRR
+  - Inverting / Non-Inverting, Adder, Subtractor
+  - Integrator, Differentiator, Triangle Wave Generator
+============================================================

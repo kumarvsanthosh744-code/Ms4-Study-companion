@@ -1,0 +1,187 @@
+[CA1]
+============================================================
+  MATHS (23I101) | CA 1 - BELOW AVERAGE (FULL PASS + BUFFER)
+  Portion: CO 1 & CO 2 | Tentative: Oct 10 - Oct 15
+  Total Topics Included: 8
+============================================================
+
+  1. Local Maxima, Minima & Saddle Points (CO 1)
+     Idea   : Find peaks, valleys, and saddle points of a 2-variable
+              surface z = f(x, y) using partial derivatives.
+     Book   : Thomas' Calculus Sec 14.7 (pp. 849-855)
+     Action : Solve fx=0, fy=0 for critical points, then check
+              D = fxx*fyy - (fxy)^2 to classify Max, Min, or Saddle.
+
+  2. Taylor's 2-Variable Quadratic Approximation at (0,0) (CO 1)
+     Idea   : Approximate a curved 2-variable function near (0,0)
+              using a simple quadratic polynomial.
+     Book   : Thomas' Calculus Sec 14.9 (pp. 870-871)
+     Action : Memorize the 2-variable Taylor formula and solve
+              e^x*cos(y) and cos(x)*cos(y) up to 2nd-degree terms.
+
+  3. Chain Rule for Two-Variable Functions (CO 1)
+     Idea   : Differentiate a function z(x,y) when x and y depend
+              on new variables u and v.
+     Book   : Thomas' Calculus Sec 14.4 (pp. 821-823)
+     Action : Draw the variable tree first, find dz/du and dz/dv,
+              and plug in (u,v) -> (x,y) only at the final step.
+
+  4. Double Integral over a Rectangular Region (CO 2)
+     Idea   : Find volume under z = f(x,y) over a simple box
+              a <= x <= b, c <= y <= d by integrating twice.
+     Book   : Thomas' Calculus Sec 15.1 (pp. 882-886)
+     Action : Practice 5 direct iterated integrals; treat the outer
+              variable as a constant while integrating the inner one.
+
+  5. Reversing the Order of Double Integration (CO 2)
+     Idea   : Swap dx dy <-> dy dx when an inner integral is hard
+              or impossible to solve in the given order.
+     Book   : Thomas' Calculus Sec 15.2 (pp. 887-895)
+     Action : Always sketch the bounded curves first, draw vertical
+              or horizontal strips, then rewrite the new limits.
+
+  6. Lagrange Multipliers - Single Constraint (CO 1)
+     Idea   : Maximize or minimize f(x,y) while staying strictly
+              on a boundary curve g(x,y) = 0.
+     Book   : Thomas' Calculus Sec 14.8 (pp. 858-864)
+     Action : Set grad(f) = lambda * grad(g) with g(x,y) = 0;
+              solve the 3 equations to get extreme points cleanly.
+
+  7. Limits & Continuity Along Two Paths (CO 1)
+     Idea   : Show a 2-variable limit does not exist by getting two
+              different answers along two paths to (0,0).
+     Book   : Thomas' Calculus Sec 14.2 (pp. 800-806)
+     Action : Test paths y = m*x and y = x^2 (common 2M-4M problem).
+
+  8. Double Integrals in Polar Coordinates (CO 2)
+     Idea   : Switch to radius r and angle theta when the region is
+              a circle, semi-circle, or ring (x^2 + y^2 = r^2).
+     Book   : Thomas' Calculus Sec 15.4 (pp. 900-905)
+     Action : Substitute x=r*cos(t), y=r*sin(t) and NEVER forget
+              the Jacobian factor: dx dy = r dr d(theta).
+
+[END_CA1]
+
+[CA2]
+============================================================
+  MATHS (23I101) | CA 2 - BELOW AVERAGE (FULL PASS + BUFFER)
+  Portion: CO 3 & CO 4 | Tentative: Nov 10 - Nov 15
+  Total Topics Included: 8
+============================================================
+
+  1. Linear 1st-Order Differential Equation (ODE) (CO 3)
+     Idea   : Solve equations of the form y' + P(x)*y = Q(x) by
+              multiplying with an Integrating Factor (IF).
+     Book   : Kreyszig Sec 1.5
+     Action : Compute IF = e^(int P dx), solve y*IF = int(Q*IF)+C,
+              then plug in the Initial Value Problem (IVP) condition.
+
+  2. Newton's Law of Cooling - Separable ODE (CO 3)
+     Idea   : Model how fast a hot object cools down toward room
+              temperature using a separable differential equation.
+     Book   : Kreyszig Sec 1.3
+     Action : Solve dT/dt = k*(T - T_env) -> use t=0 for C, second
+              temperature for k, then find the asked time.
+
+  3. Exact Differential Equation Test & Solution (CO 3)
+     Idea   : Check if M dx + N dy = 0 comes directly from the
+              total differential of a function u(x,y) = C.
+     Book   : Kreyszig Sec 1.4
+     Action : Verify dM/dy == dN/dx first, then integrate M dx
+              (y const) + terms of N without x dy = C.
+
+  4. 2nd-Order Homogeneous ODE - Constant Coefficients (CO 4)
+     Idea   : Solve y'' + a*y' + b*y = 0 by turning it into a
+              simple quadratic characteristic equation.
+     Book   : Kreyszig Sec 2.2
+     Action : Solve m^2 + a*m + b = 0 for all 3 root cases (real
+              distinct, repeated, complex) and apply y(0), y'(0).
+
+  5. Free Damped Mass-Spring System (CO 4)
+     Idea   : Model a vibrating spring with damping friction using
+              a 2nd-order constant-coefficient ODE.
+     Book   : Kreyszig Sec 2.4 (Examples 1-2)
+     Action : Write m*y'' + c*y' + k*y = 0, compare c^2 vs 4*m*k
+              (overdamped / critically damped / underdamped).
+
+  6. Non-Exact ODE via Integrating Factor (CO 3)
+     Idea   : Turn a non-exact equation (My != Nx) into an exact
+              one by multiplying by a special factor F(x) or F(y).
+     Book   : Kreyszig Sec 1.4
+     Action : Check (My-Nx)/N = f(x) or (Nx-My)/M = g(y) to find
+              the Integrating Factor, multiply through, and solve.
+
+  7. Euler-Cauchy 2nd-Order Equation (CO 4)
+     Idea   : Solve variable-coefficient equations of the special
+              form x^2*y'' + a*x*y' + b*y = 0 using y = x^m.
+     Book   : Kreyszig Sec 2.5
+     Action : Solve m(m-1) + a*m + b = 0 and memorize all 3 root
+              forms (real powers, repeated ln(x), complex cos/sin).
+
+  8. Wronskian Test for Linear Independence (CO 4)
+     Idea   : Check whether two solutions y1 and y2 are genuinely
+              independent (not scalar multiples of each other).
+     Book   : Kreyszig Sec 2.6
+     Action : Compute W = y1*y2' - y2*y1'; if W != 0, they are
+              linearly independent (direct 2M-4M exam question).
+
+[END_CA2]
+
+[CA3]
+============================================================
+  MATHS (23I101) | CA 3 - BELOW AVERAGE (FULL PASS + BUFFER)
+  Portion: CO 5 ONLY (Vector Calculus) | Tentative: Dec 10 - Dec 15
+  Total Topics Included: 7
+============================================================
+
+  1. Gradient & Directional Derivative (Steepest Ascent)
+     Idea   : Gradient grad(f) points in the steepest uphill slope
+              of a scalar field; directional derivative gives slope
+              along any chosen direction u.
+     Book   : Kreyszig Sec 9.7 (pp. 395-401) | Thomas' Sec 14.5
+     Action : Compute grad(f) and D_u(f) = grad(f) . u (always
+              divide u by its length |u| to make it a unit vector).
+
+  2. Divergence & Curl (Solenoidal & Irrotational Check)
+     Idea   : Divergence measures outward spread of a vector field
+              (0 = solenoidal); Curl measures rotation (0 = irrotational).
+     Book   : Kreyszig Sec 9.8 - 9.9 (pp. 402-408)
+     Action : Practice div(F) = dF1/dx + dF2/dy + dF3/dz and
+              curl(F) using the 3x3 determinant (direct 2M-4M score).
+
+  3. Green's Theorem in the Plane (Circulation Form)
+     Idea   : Converts a closed 2D line integral around boundary C
+              into a much easier double integral over the inside R.
+     Book   : Kreyszig Sec 10.4 (pp. 433-438) | Thomas' Sec 16.4
+     Action : Practice int_C (M dx + N dy) = iint_R (dN/dx - dM/dy) dA
+              on circles and rectangles.
+
+  4. Gauss Divergence Theorem (Closed Surface -> Volume)
+     Idea   : Converts outward flux across a closed 3D surface S
+              into a single triple integral of div(F) over volume V.
+     Book   : Kreyszig Sec 10.7 (pp. 452-457) | Thomas' Sec 16.8
+     Action : Compute flux via iiint(div F) dV over a cube or box
+              first -- fastest guaranteed 10-mark method.
+
+  5. Line Integrals & Work Done Along a Curve r(t)
+     Idea   : Calculate total work done by a force field F while
+              moving an object along a curved path r(t).
+     Book   : Kreyszig Sec 10.1 (pp. 413-418) | Thomas' 16.1-16.2
+     Action : Parameterize curve r(t), find derivative r'(t), and
+              integrate Work = int_a^b F(r(t)) . r'(t) dt.
+
+  6. Path Independence & Scalar Potential Function
+     Idea   : When curl(F) = 0 (conservative field), work depends
+              ONLY on start point A and end point B, not the path.
+     Book   : Kreyszig Sec 10.2 (pp. 419-425) | Thomas' Sec 16.3
+     Action : Verify curl(F) = 0, integrate components to find
+              potential phi(x,y,z), then compute Work = phi(B)-phi(A).
+
+  7. Stokes' Theorem (Circulation via Surface Integral)
+     Idea   : 3D version of Green's Theorem -- links circulation
+              around a 3D loop C to curl(F) across surface S.
+     Book   : Kreyszig Sec 10.9 (pp. 463-468) | Thomas' Sec 16.7
+     Action : Compute curl(F), dot with outward normal n (+k for
+              xy-plane curves), and integrate over the region.
+
+[END_CA3]

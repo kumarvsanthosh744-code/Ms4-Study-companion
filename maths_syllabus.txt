@@ -1,0 +1,42 @@
+============================================================
+  SUBJECT 1: MATHEMATICS (23I101 - CALCULUS)
+  PSG College of Technology | B.Tech IT - Sem 1
+============================================================
+
+  TENTATIVE EXAM SCHEDULE (Dates Only - No Year):
+  - CA 1     : CO 1 & CO 2        (Tentative: Oct 10 - 15)
+  - CA 2     : CO 3 & CO 4        (Tentative: Nov 10 - 15)
+  - CA 3     : CO 5 ONLY          (Tentative: Dec 10 - 15)
+  - Semester : All 5 COs          (Tentative: Late Dec - Jan)
+
+  TEXTBOOKS:
+  - CO 1, CO 2, CO 5 : Thomas' Calculus (14th Ed.)
+  - CO 3, CO 4, CO 5 : Kreyszig Adv. Engg. Maths (10th Ed.)
+
+  [CA 1] CO 1 - DIFFERENTIAL CALCULUS:
+  - Functions of two variables, Limits & Continuity
+  - Partial Derivatives, Chain Rule
+  - Extreme Values, Saddle Points & Lagrange Multipliers
+  - Taylor's Formula for two variables
+
+  [CA 1] CO 2 - MULTIPLE INTEGRALS:
+  - Double Integrals over Rectangles & General Regions
+  - Fubini's Theorem & Reversing Order of Integration
+  - Area / Volume & Double Integrals in Polar Form
+
+  [CA 2] CO 3 - FIRST ORDER ODE:
+  - Separable ODE & Modeling (Mixing, Newton's Cooling)
+  - Exact ODE, Integrating Factors & Linear ODE
+
+  [CA 2] CO 4 - SECOND ORDER LINEAR ODE:
+  - Constant Coefficients, Free Mass-Spring Oscillations
+  - Euler-Cauchy Equations & Wronskian
+  - RLC Electric Circuit & Variation of Parameters
+
+  [CA 3] CO 5 ONLY - VECTOR CALCULUS:
+  - Gradient & Directional Derivative of a Scalar Field
+  - Divergence & Curl of a Vector Field
+  - Line Integrals & Path Independence (Potential Function)
+  - Green's Theorem in the Plane (Circulation & Flux)
+  - Stokes' Theorem & Gauss Divergence Theorem
+============================================================

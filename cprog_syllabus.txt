@@ -1,0 +1,38 @@
+============================================================
+  SUBJECT 4: C PROGRAMMING (23I104)
+  PSG College of Technology | B.Tech IT - Sem 1
+============================================================
+
+  TENTATIVE EXAM SCHEDULE (Dates Only - No Year):
+  - CA 1     : Unit I & Unit II   (Tentative: Oct 10 - 15)
+  - CA 2     : Unit III & Unit IV (Tentative: Nov 10 - 15)
+  - CA 3     : Unit V ONLY        (Tentative: Dec 10 - 15)
+  - Semester : All 5 Units        (Tentative: Late Dec - Jan)
+
+  [CA 1] UNIT I - INTRODUCTION TO PROGRAMMING:
+  - Programming Languages, Paradigms (Structured, OOP, Func)
+  - Algorithm, Pseudocode & Flowchart Symbols
+  - Compilation Lifecycle (Preprocessor -> Loader), Embedded C
+
+  [CA 1] UNIT II - C BASICS & CONTROL STATEMENTS:
+  - Structure of C, Tokens, Data Types, Enum, Operators
+  - printf / scanf, if-else, switch, for / while / do-while
+  - Nested Loops, Patterns, break, continue, goto
+
+  [CA 2] UNIT III - FUNCTIONS, RECURSION & POINTERS:
+  - Function Declaration / Definition / Call (4 Categories)
+  - Call by Value vs Call by Reference, Recursion
+  - Macros, Storage Classes (auto, register, static, extern)
+  - Pointers (&, *, Arithmetic) & Function Pointers
+
+  [CA 2] UNIT IV - ARRAYS & STRINGS:
+  - 1D & 2D Arrays (Matrices), Passing Arrays to Functions
+  - Strings & <string.h> + Manual String Programs
+  - Pointer to Array vs Array of Pointers, argc & argv
+
+  [CA 3] UNIT V ONLY - STRUCTURES, UNION & DATA FILES:
+  - Structures (struct), Dot (.) vs Arrow (->), Nested Structs
+  - Array of Structures & Passing/Returning Structs
+  - Union vs Structure, Dynamic Memory (malloc/calloc/realloc)
+  - File Handling (fopen, fclose, fprintf, fscanf, fgetc/fputc)
+============================================================

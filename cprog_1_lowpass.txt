@@ -1,0 +1,105 @@
+[CA1]
+============================================================
+  C PROGRAMMING (23I104) | CA 1 - LOW PASS (MUST-DO ONLY)
+  Portion: Unit I & II | Tentative: Oct 10 - Oct 15
+  Total Topics Included: 4
+============================================================
+
+  1. Algorithm, Flowchart & C Program Build Lifecycle
+     Idea   : Plan logic with steps/diagrams before coding, and
+              know how .c code turns into a runnable .exe file.
+     Action : Draw all 6 flowchart symbols and memorize the 5
+              stages: Preprocessor -> Compiler -> Assembler ->
+              Linker -> Loader.
+
+  2. Data Types, Operators & Precedence
+     Idea   : Pick the right variable type (int, float, char) and
+              evaluate expressions in the exact C priority order.
+     Action : Memorize format specifiers (%d, %f, %c, %lf) and
+              dry-run ++i vs i++, ternary (?:), and && / || traps.
+
+  3. Decision Making: if-else Ladder & switch-case
+     Idea   : Branch program execution based on conditions or menu
+              choices.
+     Action : Code 2 clean programs: (a) Menu calculator using
+              switch (include break!), (b) Grade/Bill else-if slab.
+
+  4. Looping: for, while, do-while + break / continue
+     Idea   : Repeat tasks automatically; entry-controlled (for,
+              while) check first, exit-controlled (do-while) runs 1x.
+     Action : Write a 4-point loop comparison table and code 3
+              must-do programs: Prime, Palindrome, and Armstrong.
+
+[END_CA1]
+
+[CA2]
+============================================================
+  C PROGRAMMING (23I104) | CA 2 - LOW PASS (MUST-DO ONLY)
+  Portion: Unit III & IV | Tentative: Nov 10 - Nov 15
+  Total Topics Included: 5
+============================================================
+
+  1. Functions: 4 Categories & Pass by Value vs Reference
+     Idea   : Break big code into reusable blocks; passing a
+              pointer (&x) lets a function modify the original value.
+     Action : Code swap(int *a, int *b) using pointers, trace
+              addresses on paper, and list 4 Value vs Ref diffs.
+
+  2. Recursion: Factorial, Fibonacci & GCD
+     Idea   : A function calling itself on a smaller input until
+              it hits a stopping condition (Base Case).
+     Action : Always write Base Case first; trace factorial(4) as
+              a step-by-step call stack diagram.
+
+  3. Pointers Basics (&, *, Pointer Arithmetic)
+     Idea   : A pointer stores a memory address; ptr++ jumps by
+              sizeof(data_type) bytes, not just 1 byte.
+     Action : Code a program printing a variable's value & address
+              and verify int* jumps by 4 bytes on ptr++.
+
+  4. 1D & 2D Arrays (Sum, Max, Matrix Add / Transpose)
+     Idea   : Store lists (1D) or grids/matrices (2D) in contiguous
+              memory and process them with nested for loops.
+     Action : Code matrix input/output, Transpose (swap i and j),
+              and Matrix Addition cleanly.
+
+  5. Strings: <string.h> Functions & Manual Reverse
+     Idea   : Strings in C are char arrays ending with '\0' (null
+              character).
+     Action : Practice strlen, strcpy, strcat, strcmp, and code
+              a loop to reverse a string without using strrev().
+
+[END_CA2]
+
+[CA3]
+============================================================
+  C PROGRAMMING (23I104) | CA 3 - LOW PASS (MUST-DO ONLY)
+  Portion: Unit V ONLY (Structs, Union & Files) | Tentative: Dec 10 - Dec 15
+  Total Topics Included: 4
+============================================================
+
+  1. Structures (struct): Syntax, Dot (.) vs Arrow (->)
+     Idea   : Group different data types (roll, name, marks) into
+              one custom record; use (.) normally and (->) via ptr.
+     Action : Define a Student struct, input and print 1 record
+              using both s.marks and ptr->marks.
+
+  2. Array of Structures (N Student Records)
+     Idea   : Store multiple student records in one array so you
+              can loop, search, or find the class topper easily.
+     Action : Code a clean program for 5 students in a struct
+              array and print the student with highest marks.
+
+  3. Structure vs Union Comparison
+     Idea   : Struct gives each member its own memory; Union
+              shares one memory block (size = largest member only).
+     Action : Memorize the 5-point Struct vs Union table and code
+              a short demo showing one union write overwriting others.
+
+  4. File Handling Basics (fopen, fprintf, fscanf, fclose)
+     Idea   : Save program data permanently to disk .txt files
+              so it is not lost when the console closes.
+     Action : Memorize modes ("r", "w", "a"), always check
+              if (fp == NULL), and code a save + load text demo.
+
+[END_CA3]

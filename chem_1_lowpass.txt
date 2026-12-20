@@ -1,0 +1,131 @@
+[CA1]
+============================================================
+  CHEMISTRY (23I103) | CA 1 - LOW PASS (MUST-DO ONLY)
+  Portion: Unit I & II | Tentative: Oct 10 - Oct 15
+  Total Topics Included: 6
+============================================================
+
+  1. Band Theory of Inorganic Semiconductors & Doping (U-I)
+     Idea   : Explains why metals conduct, insulators block, and
+              Si/Ge conduct better when doped with P (n) or B (p).
+     Notes  : UNIT 1 - 15.09.2026.pdf | pp. 2-9
+     Action : Draw energy band gaps (Diamond 5 eV, Si 1.1, Ge 0.7)
+              and sketch n-type (extra electron) vs p-type (hole).
+
+  2. Organic Light-Emitting Diode - OLED (U-I)
+     Idea   : Thin plastic-like organic layers emit light directly
+              when injected electrons and holes recombine (no backlight).
+     Notes  : LED.pdf pp. 5-9 | UNIT 1 pp. 34-38
+     Action : Draw labeled ITO / HTL / EML / ETL / Al stack and
+              write all 4 steps: injection, transport, recomb, light.
+
+  3. Conducting Polymers: p-Type & n-Type Doping (U-I)
+     Idea   : Conjugated plastics like Polyacetylene & Polyaniline
+              conduct electricity once oxidized (p) or reduced (n).
+     Notes  : UNIT 1 - 15.09.2026.pdf | pp. 17-20
+     Action : Write p-type (oxidative) and n-type (reductive)
+              doping reactions showing polaron & bipolaron formation.
+
+  4. Photolithography & Positive vs Negative Resists (U-II)
+     Idea   : Prints microscopic circuit patterns onto silicon
+              wafers using UV light, a mask, and light-sensitive resist.
+     Notes  : Unit -2.pdf | pp. 4-9
+     Action : Draw side-by-side Positive (Novolac/DNQ dissolves in
+              UV) vs Negative (Cinnamate hardens in UV) resist steps.
+
+  5. Ultrapure Water (UPW) & Electrodeionisation CEDI (U-II)
+     Idea   : Microchip rinsing needs ultra-clean water with almost
+              zero ions (18.2 MOhm-cm) made in 6 purification stages.
+     Notes  : Unit -2.pdf | pp. 10-19
+     Action : Write Ion-Exchange equations (RH2, R(OH)2 + HCl /
+              NaOH), Reverse Osmosis (RO), and chemical-free CEDI.
+
+  6. PCB Through-Hole Plating & Electroless Copper (U-II)
+     Idea   : Coats drilled Printed Circuit Board (PCB) holes with
+              copper chemically (no electricity) so layers connect.
+     Notes  : Unit -2.pdf | pp. 24-28
+     Action : List THP steps, SnCl2/PdCl2 activation, HCHO copper
+              bath, FeCl3 etching, and 10% NaOH resist stripping.
+
+[END_CA1]
+
+[CA2]
+============================================================
+  CHEMISTRY (23I103) | CA 2 - LOW PASS (MUST-DO ONLY)
+  Portion: Unit III & IV | Tentative: Nov 10 - Nov 15
+  Total Topics Included: 6
+============================================================
+
+  1. Eutectic Solder (63Sn-37Pb) & Lead-Free Solders (U-III)
+     Idea   : 63% Tin - 37% Lead melts sharply at 183 deg C, but
+              toxic lead is replaced by Tin-Silver-Copper (SAC).
+     Notes  : IT_Unit 3 notes (1).pdf | pp. 4, 7-10
+     Action : Draw Sn-Pb eutectic phase diagram + cooling curves
+              and list SAC lead-free challenges (higher melting temp).
+
+  2. Conductive Adhesives: Isotropic ICA vs Anisotropic ACA
+     Idea   : Glue filled with silver conducts in all directions
+              (ICA) or vertically only for fine-pitch flip-chips (ACA).
+     Notes  : IT_Unit 3 notes (1).pdf | pp. 15-18
+     Action : Sketch ICA percolation threshold (Vc) vs z-axis ACA
+              conduction and write a 5-point comparison table.
+
+  3. Electronic Packaging Levels (0-5) & Flip-Chip (U-III)
+     Idea   : Connects tiny silicon chips up to full computer racks
+              via Wire Bonding or bump-down Flip-Chip mounting.
+     Notes  : IT_Unit 3 notes (1).pdf | pp. 1-4
+     Action : List Packaging Levels 0 to 5 and compare Wire Bonding
+              vs Flip-Chip (BGA) and Through-Hole vs Surface Mount.
+
+  4. Nernst Equation & Electrolyte Concentration Cell (U-IV)
+     Idea   : Calculates exact cell voltage at any ion concentration
+              and explains cells driven purely by concentration diff.
+     Notes  : unit iv -electrochemical power sources.pdf pp. 11-14
+     Action : Derive E = E0 - (0.0591/n)*log(Q) and practice one
+              electrolyte concentration cell numerical.
+
+  5. Lead-Acid Secondary Battery (Car Battery) (U-IV)
+     Idea   : Rechargeable Pb / PbO2 / H2SO4 battery where both
+              plates turn to PbSO4 on discharge and reverse on charge.
+     Notes  : unit iv -electrochemical power sources.pdf pp. 26-30
+     Action : Write anode, cathode, and net reversible equation
+              (Pb + PbO2 + 2H2SO4 <-> 2PbSO4 + 2H2O).
+
+  6. Lithium-Ion Rechargeable Battery (U-IV)
+     Idea   : Li+ ions shuttle back and forth between Graphite anode
+              and LiMO2 cathode (rocking-chair intercalation).
+     Notes  : unit iv -electrochemical power sources.pdf pp. 30-32
+     Action : Draw Graphite / LiMO2 diagram, write charge/discharge
+              intercalation reactions, and list 4 key advantages.
+
+[END_CA2]
+
+[CA3]
+============================================================
+  CHEMISTRY (23I103) | CA 3 - LOW PASS (MUST-DO ONLY)
+  Portion: Unit V ONLY (Sensors & Colorimetry) | Tentative: Dec 10 - Dec 15
+  Total Topics Included: 3
+============================================================
+
+  1. Potentiometric Sensors, Buffer (ISAB) & 4 ISEs (U-V)
+     Idea   : Measures ion concentration (like pH or Fluoride) via
+              voltage across a selective membrane (zero current).
+     Notes  : Unit V.pdf (upload Unit V.pdf for page numbers)
+     Action : Draw Glass pH and LaF3 Fluoride Ion-Selective
+              Electrodes (ISE) and explain Ionic Strength Buffer ISAB.
+
+  2. Amperometric Glucose Biosensor (Blood Sugar Meter)
+     Idea   : Glucose Oxidase (GOx) enzyme oxidizes blood glucose;
+              the resulting electric current tells sugar level.
+     Notes  : Unit V.pdf (upload Unit V.pdf for page numbers)
+     Action : Write the GOx/FAD glucose reaction and explain how
+              ferrocene / quinone mediators carry electrons to sensor.
+
+  3. Beer-Lambert's Law & Colorimetry of Iron Fe3+ (U-V)
+     Idea   : Darker colored solutions absorb more light (A = e*C*x)
+              so light absorbance directly reveals Fe3+ concentration.
+     Notes  : Unit V.pdf (upload Unit V.pdf for page numbers)
+     Action : Write A = e*C*x, draw the colorimeter block diagram,
+              and list steps to estimate Fe3+ using KCNS reagent.
+
+[END_CA3]

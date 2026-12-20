@@ -1,0 +1,243 @@
+[CA1]
+============================================================
+  C PROGRAMMING (23I104) | CA 1 - TOPPER 90+ (COMPLETE DETAILED SET)
+  Portion: Unit I & II | Tentative: Oct 10 - Oct 15
+  Total Topics Included: 10
+============================================================
+
+  1. Algorithm, Flowchart & C Program Build Lifecycle
+     Idea   : Plan logic with steps/diagrams before coding, and
+              know how .c code turns into a runnable .exe file.
+     Action : Draw all 6 flowchart symbols and memorize the 5
+              stages: Preprocessor -> Compiler -> Assembler ->
+              Linker -> Loader.
+
+  2. Data Types, Operators & Precedence
+     Idea   : Pick the right variable type (int, float, char) and
+              evaluate expressions in the exact C priority order.
+     Action : Memorize format specifiers (%d, %f, %c, %lf) and
+              dry-run ++i vs i++, ternary (?:), and && / || traps.
+
+  3. Decision Making: if-else Ladder & switch-case
+     Idea   : Branch program execution based on conditions or menu
+              choices.
+     Action : Code 2 clean programs: (a) Menu calculator using
+              switch (include break!), (b) Grade/Bill else-if slab.
+
+  4. Looping: for, while, do-while + break / continue
+     Idea   : Repeat tasks automatically; entry-controlled (for,
+              while) check first, exit-controlled (do-while) runs 1x.
+     Action : Write a 4-point loop comparison table and code 3
+              must-do programs: Prime, Palindrome, and Armstrong.
+
+  5. Programming Paradigms & Static vs Dynamic Typing
+     Idea   : Compare C (Structured, Static typed) with Object-
+              Oriented (OOP) and Functional languages.
+     Action : Write a neat comparison table for Structured vs OOP
+              vs Functional, and Static vs Dynamic type checking.
+
+  6. Embedded C (Microprocessor vs Microcontroller)
+     Idea   : C running on tiny hardware chips (washing machines,
+              cars, IoT) with strict memory & speed limits.
+     Action : Memorize 4 differences (CPU-only vs CPU+RAM+ROM on
+              one chip) and 3 real-world Embedded C examples.
+
+  7. Nested Loops & Star / Number Pattern Programs
+     Idea   : Outer loop controls rows; inner loop prints spaces
+              and stars/numbers inside each row.
+     Action : Code and dry-run Right Triangle, Pyramid, and
+              Floyd's Triangle by tracking row i and column j.
+
+  8. Bitwise Operators & Enumeration (enum)
+     Idea   : Manipulate individual binary bits (&, |, ^, <<, >>)
+              and give readable names to integer constants via enum.
+     Action : Practice bitwise ops on 8-bit binary numbers and
+              write a small enum program for weekday codes.
+
+  9. Series Summation & Number-System Loops
+     Idea   : Accumulate math series terms or convert bases inside
+              a loop with clean input validation.
+     Action : Code Sine/Cosine series, Decimal-to-Binary, and a
+              do-while menu with validated integer input.
+
+  10. Output-Tracing Traps (Precedence, Signed, Switch)
+     Idea   : Classic exam trick questions that test subtle C
+              rules like switch fallthrough and integer division.
+     Action : Dry-run missing-break switch, '=' inside if(),
+              integer division (5/2 == 2), and post/pre-increment.
+
+[END_CA1]
+
+[CA2]
+============================================================
+  C PROGRAMMING (23I104) | CA 2 - TOPPER 90+ (COMPLETE DETAILED SET)
+  Portion: Unit III & IV | Tentative: Nov 10 - Nov 15
+  Total Topics Included: 15
+============================================================
+
+  1. Functions: 4 Categories & Pass by Value vs Reference
+     Idea   : Break big code into reusable blocks; passing a
+              pointer (&x) lets a function modify the original value.
+     Action : Code swap(int *a, int *b) using pointers, trace
+              addresses on paper, and list 4 Value vs Ref diffs.
+
+  2. Recursion: Factorial, Fibonacci & GCD
+     Idea   : A function calling itself on a smaller input until
+              it hits a stopping condition (Base Case).
+     Action : Always write Base Case first; trace factorial(4) as
+              a step-by-step call stack diagram.
+
+  3. Pointers Basics (&, *, Pointer Arithmetic)
+     Idea   : A pointer stores a memory address; ptr++ jumps by
+              sizeof(data_type) bytes, not just 1 byte.
+     Action : Code a program printing a variable's value & address
+              and verify int* jumps by 4 bytes on ptr++.
+
+  4. 1D & 2D Arrays (Sum, Max, Matrix Add / Transpose)
+     Idea   : Store lists (1D) or grids/matrices (2D) in contiguous
+              memory and process them with nested for loops.
+     Action : Code matrix input/output, Transpose (swap i and j),
+              and Matrix Addition cleanly.
+
+  5. Strings: <string.h> Functions & Manual Reverse
+     Idea   : Strings in C are char arrays ending with '\0' (null
+              character).
+     Action : Practice strlen, strcpy, strcat, strcmp, and code
+              a loop to reverse a string without using strrev().
+
+  6. Storage Classes: auto, register, static, extern
+     Idea   : Controls WHERE a variable lives, its default value,
+              and whether it remembers its value across calls.
+     Action : Memorize the 4-column table (Scope, Lifetime, Default,
+              Storage) and trace a static counter over 3 calls.
+
+  7. Macros (#define Object-Like & Function-Like)
+     Idea   : Preprocessor text replacement done BEFORE compiling
+              (faster than a function call, no type checking).
+     Action : Code #define SQR(x) ((x)*(x)) with full parentheses
+              and write a 4-point Macros vs Functions table.
+
+  8. Searching & Sorting on 1D Arrays (Linear + Bubble)
+     Idea   : Find a target item in an array or sort numbers into
+              ascending order by swapping adjacent pairs.
+     Action : Code Linear Search and Bubble Sort from scratch and
+              dry-run 1 complete pass on {5, 2, 8, 1}.
+
+  9. Manual String Operations (Without <string.h>)
+     Idea   : Loop until str[i] == '\0' to analyze or transform
+              characters directly using ASCII codes.
+     Action : Code vowel/word counter, palindrome string check,
+              and lowercase -> UPPERCASE conversion.
+
+  10. Recursion Types (Direct, Indirect, Tail, Head, Tree)
+     Idea   : Classifies recursion by how/where the recursive call
+              happens (at the end = Tail, two functions = Indirect).
+     Action : Trace an indirect even/odd recursion program and
+              compare Tail vs Non-Tail stack memory usage.
+
+  11. Function Pointers & Callback Menu
+     Idea   : Store a function's address in a pointer so you can
+              choose which function to call at runtime.
+     Action : Practice int (*fp)(int, int) = add; and build a
+              2-operation calculator using a function pointer.
+
+  12. Matrix Multiplication & Array Decay to Pointer
+     Idea   : Multiply A(r1 x c1) * B(r2 x c2) using 3 nested
+              loops; arrays automatically pass their base address.
+     Action : Check c1 == r2 first, initialize C[i][j] = 0, and
+              practice passing 1D & 2D arrays to functions.
+
+  13. Pointer to Array vs Array of Pointers + argc/argv
+     Idea   : int (*p)[5] points to one 5-int row; int *p[5] holds
+              5 separate pointers; argc/argv accept terminal inputs.
+     Action : Draw memory diagrams for both declarations and code
+              a short program summing numbers from argv[].
+
+  14. Macro Side-Effect Traps & Pointer-to-Pointer (**pp)
+     Idea   : SQR(a++) expands to ((a++)*(a++)) causing double
+              increment; **pp lets a function change a pointer itself.
+     Action : Trace the SQR(a++) bug vs a normal function and
+              practice updating a pointer using int **pp.
+
+  15. 2D Memory Address Formula & Substring Search
+     Idea   : C stores 2D arrays row-by-row (row-major order) in
+              flat RAM; substring search matches patterns manually.
+     Action : Compute Base + (i*Cols + j)*sizeof(T) and code
+              manual substring matching without strstr().
+
+[END_CA2]
+
+[CA3]
+============================================================
+  C PROGRAMMING (23I104) | CA 3 - TOPPER 90+ (COMPLETE DETAILED SET)
+  Portion: Unit V ONLY (Structs, Union & Files) | Tentative: Dec 10 - Dec 15
+  Total Topics Included: 11
+============================================================
+
+  1. Structures (struct): Syntax, Dot (.) vs Arrow (->)
+     Idea   : Group different data types (roll, name, marks) into
+              one custom record; use (.) normally and (->) via ptr.
+     Action : Define a Student struct, input and print 1 record
+              using both s.marks and ptr->marks.
+
+  2. Array of Structures (N Student Records)
+     Idea   : Store multiple student records in one array so you
+              can loop, search, or find the class topper easily.
+     Action : Code a clean program for 5 students in a struct
+              array and print the student with highest marks.
+
+  3. Structure vs Union Comparison
+     Idea   : Struct gives each member its own memory; Union
+              shares one memory block (size = largest member only).
+     Action : Memorize the 5-point Struct vs Union table and code
+              a short demo showing one union write overwriting others.
+
+  4. File Handling Basics (fopen, fprintf, fscanf, fclose)
+     Idea   : Save program data permanently to disk .txt files
+              so it is not lost when the console closes.
+     Action : Memorize modes ("r", "w", "a"), always check
+              if (fp == NULL), and code a save + load text demo.
+
+  5. Nested Structures & Passing Structs to Functions
+     Idea   : Place one struct inside another (e.g., Date inside
+              Student) and pass it by value or by pointer.
+     Action : Code Student containing Date and pass it to a
+              display(const Student *s) helper function.
+
+  6. Dynamic Memory Allocation (malloc, calloc, realloc)
+     Idea   : Request flexible heap memory at runtime when you
+              do not know the list size in advance, then free() it.
+     Action : Memorize malloc (garbage) vs calloc (zero-filled),
+              always check NULL, expand via realloc, and call free().
+
+  7. File Copy & Character/Line Counting Program
+     Idea   : Copy any text file character-by-character using
+              fgetc() and fputc() until EOF.
+     Action : Code a file-copy utility that also counts total
+              characters and newline ('\n') lines.
+
+  8. Returning a Structure & Self-Referential Structure
+     Idea   : Functions can return a whole struct; a struct with
+              a pointer to its own type builds linked lists.
+     Action : Code addComplex(Complex a, Complex b) returning a
+              struct, and sketch struct Node { int data; Node *next; }.
+
+  9. Binary Files (fread / fwrite) & Random Access (fseek)
+     Idea   : Write raw struct blocks fast with fwrite() and jump
+              straight to record #N using fseek() without scanning.
+     Action : Save an array of Student structs via fwrite(), jump
+              directly to record #3 via fseek(), and display it.
+
+  10. Structure Padding / Alignment & Dangling Pointers
+     Idea   : Compilers insert hidden padding bytes for CPU speed;
+              a freed pointer becomes dangling until set to NULL.
+     Action : Calculate sizeof(struct) with alignment padding and
+              explain setting ptr = NULL right after free(ptr).
+
+  11. Complete Mini-App Pattern (Struct + DMA + File I/O)
+     Idea   : Combine structs, dynamic memory, and file persistence
+              to build real console apps (exactly like Ms4 itself!).
+     Action : Practice writing a mini record manager with malloc
+              + realloc + text file save/load.
+
+[END_CA3]

@@ -1,0 +1,125 @@
+[CA1]
+============================================================
+  MATHS (23I101) | CA 1 - LOW PASS (MUST-DO ONLY)
+  Portion: CO 1 & CO 2 | Tentative: Oct 10 - Oct 15
+  Total Topics Included: 5
+============================================================
+
+  1. Local Maxima, Minima & Saddle Points (CO 1)
+     Idea   : Find peaks, valleys, and saddle points of a 2-variable
+              surface z = f(x, y) using partial derivatives.
+     Book   : Thomas' Calculus Sec 14.7 (pp. 849-855)
+     Action : Solve fx=0, fy=0 for critical points, then check
+              D = fxx*fyy - (fxy)^2 to classify Max, Min, or Saddle.
+
+  2. Taylor's 2-Variable Quadratic Approximation at (0,0) (CO 1)
+     Idea   : Approximate a curved 2-variable function near (0,0)
+              using a simple quadratic polynomial.
+     Book   : Thomas' Calculus Sec 14.9 (pp. 870-871)
+     Action : Memorize the 2-variable Taylor formula and solve
+              e^x*cos(y) and cos(x)*cos(y) up to 2nd-degree terms.
+
+  3. Chain Rule for Two-Variable Functions (CO 1)
+     Idea   : Differentiate a function z(x,y) when x and y depend
+              on new variables u and v.
+     Book   : Thomas' Calculus Sec 14.4 (pp. 821-823)
+     Action : Draw the variable tree first, find dz/du and dz/dv,
+              and plug in (u,v) -> (x,y) only at the final step.
+
+  4. Double Integral over a Rectangular Region (CO 2)
+     Idea   : Find volume under z = f(x,y) over a simple box
+              a <= x <= b, c <= y <= d by integrating twice.
+     Book   : Thomas' Calculus Sec 15.1 (pp. 882-886)
+     Action : Practice 5 direct iterated integrals; treat the outer
+              variable as a constant while integrating the inner one.
+
+  5. Reversing the Order of Double Integration (CO 2)
+     Idea   : Swap dx dy <-> dy dx when an inner integral is hard
+              or impossible to solve in the given order.
+     Book   : Thomas' Calculus Sec 15.2 (pp. 887-895)
+     Action : Always sketch the bounded curves first, draw vertical
+              or horizontal strips, then rewrite the new limits.
+
+[END_CA1]
+
+[CA2]
+============================================================
+  MATHS (23I101) | CA 2 - LOW PASS (MUST-DO ONLY)
+  Portion: CO 3 & CO 4 | Tentative: Nov 10 - Nov 15
+  Total Topics Included: 5
+============================================================
+
+  1. Linear 1st-Order Differential Equation (ODE) (CO 3)
+     Idea   : Solve equations of the form y' + P(x)*y = Q(x) by
+              multiplying with an Integrating Factor (IF).
+     Book   : Kreyszig Sec 1.5
+     Action : Compute IF = e^(int P dx), solve y*IF = int(Q*IF)+C,
+              then plug in the Initial Value Problem (IVP) condition.
+
+  2. Newton's Law of Cooling - Separable ODE (CO 3)
+     Idea   : Model how fast a hot object cools down toward room
+              temperature using a separable differential equation.
+     Book   : Kreyszig Sec 1.3
+     Action : Solve dT/dt = k*(T - T_env) -> use t=0 for C, second
+              temperature for k, then find the asked time.
+
+  3. Exact Differential Equation Test & Solution (CO 3)
+     Idea   : Check if M dx + N dy = 0 comes directly from the
+              total differential of a function u(x,y) = C.
+     Book   : Kreyszig Sec 1.4
+     Action : Verify dM/dy == dN/dx first, then integrate M dx
+              (y const) + terms of N without x dy = C.
+
+  4. 2nd-Order Homogeneous ODE - Constant Coefficients (CO 4)
+     Idea   : Solve y'' + a*y' + b*y = 0 by turning it into a
+              simple quadratic characteristic equation.
+     Book   : Kreyszig Sec 2.2
+     Action : Solve m^2 + a*m + b = 0 for all 3 root cases (real
+              distinct, repeated, complex) and apply y(0), y'(0).
+
+  5. Free Damped Mass-Spring System (CO 4)
+     Idea   : Model a vibrating spring with damping friction using
+              a 2nd-order constant-coefficient ODE.
+     Book   : Kreyszig Sec 2.4 (Examples 1-2)
+     Action : Write m*y'' + c*y' + k*y = 0, compare c^2 vs 4*m*k
+              (overdamped / critically damped / underdamped).
+
+[END_CA2]
+
+[CA3]
+============================================================
+  MATHS (23I101) | CA 3 - LOW PASS (MUST-DO ONLY)
+  Portion: CO 5 ONLY (Vector Calculus) | Tentative: Dec 10 - Dec 15
+  Total Topics Included: 4
+============================================================
+
+  1. Gradient & Directional Derivative (Steepest Ascent)
+     Idea   : Gradient grad(f) points in the steepest uphill slope
+              of a scalar field; directional derivative gives slope
+              along any chosen direction u.
+     Book   : Kreyszig Sec 9.7 (pp. 395-401) | Thomas' Sec 14.5
+     Action : Compute grad(f) and D_u(f) = grad(f) . u (always
+              divide u by its length |u| to make it a unit vector).
+
+  2. Divergence & Curl (Solenoidal & Irrotational Check)
+     Idea   : Divergence measures outward spread of a vector field
+              (0 = solenoidal); Curl measures rotation (0 = irrotational).
+     Book   : Kreyszig Sec 9.8 - 9.9 (pp. 402-408)
+     Action : Practice div(F) = dF1/dx + dF2/dy + dF3/dz and
+              curl(F) using the 3x3 determinant (direct 2M-4M score).
+
+  3. Green's Theorem in the Plane (Circulation Form)
+     Idea   : Converts a closed 2D line integral around boundary C
+              into a much easier double integral over the inside R.
+     Book   : Kreyszig Sec 10.4 (pp. 433-438) | Thomas' Sec 16.4
+     Action : Practice int_C (M dx + N dy) = iint_R (dN/dx - dM/dy) dA
+              on circles and rectangles.
+
+  4. Gauss Divergence Theorem (Closed Surface -> Volume)
+     Idea   : Converts outward flux across a closed 3D surface S
+              into a single triple integral of div(F) over volume V.
+     Book   : Kreyszig Sec 10.7 (pp. 452-457) | Thomas' Sec 16.8
+     Action : Compute flux via iiint(div F) dV over a cube or box
+              first -- fastest guaranteed 10-mark method.
+
+[END_CA3]

@@ -1,0 +1,149 @@
+[CA1]
+============================================================
+  BEEE (23I102) | CA 1 - BELOW AVERAGE (FULL PASS + BUFFER)
+  Portion: Unit I & II | Tentative: Oct 10 - Oct 15
+  Total Topics Included: 7
+============================================================
+
+  1. Thevenin's Theorem (Load Current Numerical)
+     Idea   : Replace a complex DC network with one voltage source
+              V_th in series with one resistor R_th across the load.
+     Repeat : 5/6 Semester Papers
+     Action : Remove R_L -> find V_th (open circuit) -> find R_th
+              (sources off) -> calculate I_L = V_th / (R_th + R_L).
+
+  2. Maxwell's Loop (Mesh) Current Method (2-Loop DC)
+     Idea   : Assign loop currents to closed meshes and apply
+              Kirchhoff's Voltage Law (KVL) to solve branch currents.
+     Repeat : 4/6 Papers + Both CA 1 Tests
+     Action : Assign clockwise I1, I2; write two KVL equations
+              carefully and solve for every resistor current.
+
+  3. Series RC / RLC AC Circuit Numerical
+     Idea   : Find total opposition (Impedance Z), current, and
+              Power Factor in an AC circuit with R, L, and C.
+     Repeat : 6/6 Semester Papers
+     Action : Compute X_L, X_C, Z = sqrt(R^2+(X_L-X_C)^2), current
+              I = V/Z, phase angle phi, and Power Factor cos(phi).
+
+  4. Single-Phase vs Three-Phase AC + Star Connection
+     Idea   : Compare household 1-phase supply with industrial
+              3-phase power and relate line vs phase voltage.
+     Repeat : 4/6 Papers + CA 1
+     Action : Write a neat 4-point comparison table and memorize
+              V_Line = sqrt(3) * V_Phase for a balanced Star load.
+
+  5. Norton's Theorem & Star-Delta Conversion
+     Idea   : Norton replaces a circuit with current source I_N in
+              parallel with R_N; Star-Delta simplifies bridge grids.
+     Action : Practice finding I_N (short load) and R_N; memorize
+              Delta-to-Star formula R1 = (Ra*Rb)/(Ra+Rb+Rc).
+
+  6. Temperature Coefficient of Resistance (2M - 3M)
+     Idea   : Metal resistance rises linearly with temperature.
+     Action : Practice R_t = R_0 * [1 + alpha * (T - T_0)] cleanly.
+
+  7. Root Mean Square (RMS) Value, Peak & Form Factors
+     Idea   : RMS is the equivalent DC value that produces the same
+              heat as an AC sine wave.
+     Action : Derive V_rms = V_m/sqrt(2) = 0.707*V_m; memorize
+              Peak Factor = 1.414 and Form Factor = 1.11.
+
+[END_CA1]
+
+[CA2]
+============================================================
+  BEEE (23I102) | CA 2 - BELOW AVERAGE (FULL PASS + BUFFER)
+  Portion: Unit III & IV | Tentative: Nov 10 - Nov 15
+  Total Topics Included: 8
+============================================================
+
+  1. Domain Theory of Hysteresis + Soft vs Hard Magnets
+     Idea   : Tiny magnetic regions (domains) align under a field
+              and lag behind during reversal, creating a B-H loop.
+     Repeat : 4/6 Semester Papers
+     Action : Draw a labeled B-H loop marking B_r (retentivity)
+              and H_c (coercivity), plus Soft vs Hard magnet table.
+
+  2. Basic Magnetic Circuit Formulas & Numericals
+     Idea   : Magnetic circuits mirror Ohm's Law: Flux = MMF /
+              Reluctance (just like Current = Voltage / Resistance).
+     Repeat : 5/6 Semester Papers
+     Action : Memorize MMF = N*I, S = l/(mu_0*mu_r*A), Phi = MMF/S;
+              always convert cm/mm to meters before calculating.
+
+  3. Full-Wave Bridge Rectifier (Circuit + PIV + Eff.)
+     Idea   : Uses 4 diodes to convert both halves of an AC wave
+              into pulsing DC without needing a centre-tap transformer.
+     Repeat : 6/6 Semester Papers
+     Action : Draw the bridge, trace conducting diode pairs in each
+              half cycle, state Peak Inverse Voltage = V_m, eff 81.2%.
+
+  4. BJT Common-Emitter (CE) Input & Output Curves
+     Idea   : Bipolar Junction Transistor (BJT) uses small base
+              current to control a large collector current.
+     Repeat : 6/6 Semester Papers
+     Action : Draw CE circuit and clearly label Cutoff, Active,
+              and Saturation regions on the output I-V graph.
+
+  5. Zener vs Avalanche Breakdown + Voltage Regulator
+     Idea   : A reverse-biased Zener diode holds output voltage
+              constant even when input voltage or load changes.
+     Repeat : 6/6 Semester Papers
+     Action : Practice I = (V_in-V_Z)/R, I_L = V_Z/R_L, I_Z = I-I_L,
+              and list 3 differences between Zener & Avalanche.
+
+  6. Ideal Transformer & Mutual Inductance Numericals
+     Idea   : Transformers step AC voltage up/down via turns ratio;
+              mutual inductance links two magnetically coupled coils.
+     Action : Practice V1/V2 = N1/N2 = I2/I1 and M = k*sqrt(L1*L2).
+
+  7. Lenz's Law in Train Braking & Permeability Formula
+     Idea   : Induced eddy currents oppose motion (contactless
+              braking); permeability relates to susceptibility chi.
+     Action : Write 4 crisp points on eddy-current train braking
+              and solve mu = mu_0 * (1 + chi).
+
+  8. Centre-Tap Full-Wave Rectifier & BJT Gain Relation
+     Idea   : Uses 2 diodes + centre-tapped transformer (higher PIV
+              = 2*V_m than bridge); beta relates collector/base gain.
+     Action : Compare Bridge vs Centre-Tap PIV and practice
+              beta = alpha / (1 - alpha).
+
+[END_CA2]
+
+[CA3]
+============================================================
+  BEEE (23I102) | CA 3 - BELOW AVERAGE (FULL PASS + BUFFER)
+  Portion: Unit V ONLY (Op-Amps) | Tentative: Dec 10 - Dec 15
+  Total Topics Included: 4
+============================================================
+
+  1. Op-Amp Integrator & Differentiator (IC 741)
+     Idea   : Operational Amplifier (Op-Amp) with a capacitor in
+              feedback integrates or differentiates input waveforms.
+     Repeat : 4/6 Semester Papers
+     Action : Draw both circuits, derive V_out using virtual ground,
+              and memorize 1 practical application for each.
+
+  2. Inverting / Non-Inverting Amp & Ideal vs Real 741
+     Idea   : Two core Op-Amp gain circuits using feedback resistor
+              R_f and input resistor R_1.
+     Repeat : 5/6 Semester Papers
+     Action : Derive A_v = -R_f/R_1 and A_v = 1 + R_f/R_1, and
+              memorize the Ideal vs Real IC 741 comparison table.
+
+  3. Summing Amplifier (Adder) & Subtractor Circuit
+     Idea   : Adds or subtracts multiple input voltages in one
+              Op-Amp stage using resistor ratios.
+     Repeat : 5/6 Semester Papers
+     Action : Draw both circuits and derive V_out using Kirchhoff's
+              Current Law (KCL) at the inverting virtual-ground node.
+
+  4. Slew Rate Max Frequency & IC 741 Pin Functions
+     Idea   : Slew Rate (SR) is the max speed an Op-Amp output can
+              change (V/us); High CMRR rejects common noise.
+     Action : Solve f_max = SR / (2*pi*V_p) and note Pins 1 & 5
+              (Offset Null) + why Common-Mode Rejection Ratio matters.
+
+[END_CA3]
