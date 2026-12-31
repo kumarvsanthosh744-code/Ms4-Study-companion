@@ -71,7 +71,15 @@
       scroll-behavior: smooth;
       overflow-x: hidden;
       width: 100%;
+      max-width: 100vw;
       transition: background-color 0.28s ease, color 0.24s ease;
+    }
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    main, section {
+      max-width: 100%;
+      overflow-x: hidden;
     }
 
     h1, h2, h3 {
@@ -147,6 +155,37 @@
       box-shadow: var(--shadow-rest);
       padding: 1.5rem 1.5rem 1.5rem 3.5rem;
       line-height: 2rem;
+    }
+    @media (max-width: 640px) {
+      .notebook-sheet {
+        background-image: repeating-linear-gradient(to bottom, transparent 0px, transparent 31px, rgba(148, 163, 184, 0.12) 31px, rgba(148, 163, 184, 0.12) 32px);
+        padding: 0.9rem 0.9rem;
+        line-height: 1.65rem;
+      }
+      .paper-card {
+        padding: 1rem !important;
+      }
+      header .h-16 {
+        height: auto;
+        min-height: 3.5rem;
+        padding-top: 0.45rem;
+        padding-bottom: 0.45rem;
+      }
+      #coachPopover {
+        width: calc(100vw - 24px) !important;
+        left: 12px !important;
+        right: 12px !important;
+        bottom: 16px !important;
+        top: auto !important;
+        transform: none !important;
+      }
+      #topicSearchInput {
+        width: 100% !important;
+      }
+      .flex-wrap > button,
+      .flex-wrap > .relative {
+        max-width: 100%;
+      }
     }
     .note-topic-row {
       padding: 0.75rem 0;
@@ -742,18 +781,18 @@
 
   <!-- Top Navigation Bar -->
   <header class="sticky top-0 z-40 border-b border-paper">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="flex items-center justify-between h-16 gap-3">
-        <button id="brandHomeBtn" type="button" class="flex items-center gap-2.5 text-left shrink-0 rounded-xl p-1 -ml-1">
-          <div class="w-9 h-9 rounded-xl btn-accent flex items-center justify-center font-extrabold text-sm shadow-sm">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6">
+      <div class="flex items-center justify-between h-16 gap-2">
+        <button id="brandHomeBtn" type="button" class="flex items-center gap-2 text-left min-w-0 shrink rounded-xl p-1 -ml-1">
+          <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl btn-accent flex items-center justify-center font-extrabold text-xs sm:text-sm shadow-sm shrink-0">
             Ph
           </div>
-          <div class="leading-tight">
-            <div class="font-bold text-paper-main text-sm sm:text-base flex items-center gap-1.5">
-              <span>Phyllotaxis</span>
+          <div class="leading-tight min-w-0">
+            <div class="font-bold text-paper-main text-sm sm:text-base flex items-center gap-1.5 truncate">
+              <span class="truncate">Phyllotaxis</span>
               <span class="hidden sm:inline-block text-[10px] font-semibold px-1.5 py-0.5 rounded-full accent-soft border">137.5°</span>
             </div>
-            <div class="text-[11px] text-paper-muted">PSG Tech • B.Tech IT Sem 1</div>
+            <div class="text-[10px] sm:text-[11px] text-paper-muted truncate">PSG Tech • IT Sem 1</div>
           </div>
         </button>
 
@@ -775,20 +814,20 @@
           </button>
         </nav>
 
-        <div class="flex items-center gap-2 shrink-0">
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
           <div class="hidden sm:flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-amber-50 border border-amber-200 text-amber-800 text-xs font-semibold">
             <i data-lucide="zap" class="w-3.5 h-3.5 text-amber-500"></i>
             <span id="headerXpText">0 XP</span>
           </div>
-          <button id="howToUseBtn" type="button" class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg accent-soft border text-xs font-semibold" title="How to use this website">
-            <i data-lucide="help-circle" class="w-3.5 h-3.5"></i>
+          <button id="howToUseBtn" type="button" class="flex items-center gap-1 px-2 sm:px-2.5 py-1.5 rounded-lg accent-soft border text-xs font-semibold" title="How to use this website">
+            <i data-lucide="help-circle" class="w-4 h-4 sm:w-3.5 sm:h-3.5"></i>
             <span class="hidden sm:inline">How to Use</span>
           </button>
-          <button id="themeToggleBtn" type="button" class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-paper-muted border border-paper text-xs font-semibold text-paper-main">
-            <i id="themeToggleIcon" data-lucide="moon" class="w-3.5 h-3.5"></i>
+          <button id="themeToggleBtn" type="button" class="flex items-center gap-1 px-2 sm:px-2.5 py-1.5 rounded-lg bg-paper-muted border border-paper text-xs font-semibold text-paper-main" aria-label="Toggle theme">
+            <i id="themeToggleIcon" data-lucide="moon" class="w-4 h-4 sm:w-3.5 sm:h-3.5"></i>
             <span class="hidden sm:inline" id="themeToggleLabel">Dark</span>
           </button>
-          <button id="editProfileBtn" type="button" class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-paper-muted border border-paper text-xs sm:text-sm font-medium text-paper-main">
+          <button id="editProfileBtn" type="button" class="hidden sm:flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-paper-muted border border-paper text-xs sm:text-sm font-medium text-paper-main">
             <i data-lucide="user-circle-2" class="w-4 h-4" style="color: var(--accent)"></i>
             <span id="headerNameText" class="max-w-[110px] sm:max-w-[150px] truncate">First-Year IT</span>
           </button>
@@ -1277,9 +1316,9 @@
 
     function triggerDiceTransition(onDone) {
       const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduced) { onDone(); return; }
       const overlay = document.getElementById('diceOverlay');
       const cube = document.getElementById('diceCube');
+      if (reduced || !overlay || !cube) { onDone(); return; }
       cube.classList.remove('rolling');
       overlay.classList.add('active');
       void cube.offsetWidth;
@@ -1800,7 +1839,7 @@
         .join('');
     }
 
-    /* ==================== VIEW 4: 7-DAY PLANNER ==================== */
+    // Ensure safe scroll & touch handling on planner slot selection for mobile
     function renderPlanner() {
       const t = computeTotals();
       document.getElementById('kpiSlots').textContent = `${t.filledSlots} / 14`;
@@ -1816,12 +1855,12 @@
           const slotKey = `${dIdx}:${period}`;
           const highlightCls = lastRolledKey === slotKey ? 'slot-rolled-highlight' : '';
           if (!slot) {
-            return `<button type="button" data-pick-slot="${slotKey}" class="w-full text-left p-3 rounded-xl border border-dashed border-paper bg-paper-muted/40 hover:border-slate-400 ${highlightCls}">
+            return `<button type="button" data-pick-slot="${slotKey}" class="w-full text-left p-3 sm:p-3.5 rounded-xl border border-dashed border-paper bg-paper-muted/40 hover:border-slate-400 active:scale-[0.99] ${highlightCls}">
               <div class="text-[10px] font-bold uppercase tracking-wider text-paper-muted">${label}</div>
-              <div class="text-xs text-paper-muted mt-0.5">+ Click to schedule</div>
+              <div class="text-xs text-paper-muted mt-0.5">+ Tap to schedule</div>
             </button>`;
           }
-          return `<button type="button" data-pick-slot="${slotKey}" class="w-full text-left p-3 rounded-xl border accent-soft ${highlightCls}">
+          return `<button type="button" data-pick-slot="${slotKey}" class="w-full text-left p-3 sm:p-3.5 rounded-xl border accent-soft active:scale-[0.99] ${highlightCls}">
             <div class="flex items-center justify-between gap-2">
               <span class="text-[10px] font-bold uppercase tracking-wider">${label} • ${escapeHtml(slot.subject)}</span>
               <span class="text-[11px] font-extrabold bg-paper-surface text-paper-main px-2 py-0.5 rounded-md border border-paper">${Number(slot.hours).toFixed(1)}h</span>
@@ -1829,8 +1868,8 @@
             <div class="text-xs font-semibold text-paper-main mt-1 truncate">${escapeHtml(slot.topic || 'Focused study session')}</div>
           </button>`;
         };
-        return `<div class="grid grid-cols-1 sm:grid-cols-12 gap-2 items-center">
-          <div class="sm:col-span-2 text-xs font-extrabold text-paper-main">${dayName}</div>
+        return `<div class="grid grid-cols-1 sm:grid-cols-12 gap-2 items-stretch sm:items-center">
+          <div class="sm:col-span-2 text-xs font-extrabold text-paper-main pt-2 sm:pt-0">${dayName}</div>
           <div class="sm:col-span-5">${renderCell('morning', 'Morning')}</div>
           <div class="sm:col-span-5">${renderCell('evening', 'Evening')}</div>
         </div>`;
